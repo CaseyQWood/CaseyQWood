@@ -1,16 +1,62 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Casey 👋</h1>
 
-<!--
-**CaseyQWood/CaseyQWood** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>Frontend-focused full-stack engineer specializing in Shopify commerce.</b><br>
+  React &amp; TypeScript up front, Node / Python / Azure behind it — with a niche in the revenue zone: Checkout, POS, and Customer Account extensions.
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  📍 Regina, SK · 4+ years shipping production e-commerce &amp; AI products · open to frontend / full-stack roles
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### What I do
+
+I build commerce and AI products end-to-end — from a blank repo to the App Store. My sharpest edge is Shopify's extension surface (Checkout, POS, Customer Accounts), where the code has to be fast, accessible, and correct because it sits directly on the path to a sale. I'm drawn to the ambiguous problems — vague requirements, missing docs, undocumented APIs — the kind where you have to dig in and figure it out.
+
+### Selected work
+
+**[PowerUP Retail](https://apps.shopify.com/powerup-retail) — Lead Engineer**
+My agency's first public Shopify app. I architected the full stack (React, Remix, TypeScript, PostgreSQL) and owned it from ideation through App Store release, including reverse-engineering undocumented corners of the App Bridge API to ship a stable MVP. I built the Checkout, POS, and Customer Account extensions that opened a new enterprise product line, and untangled "dependency hell" across 10+ simultaneous extension projects with a symlink-based shared-component architecture — a monorepo-style single source of truth that cut update-deployment time roughly in half.
+
+**AI Content Platform — [Home Learners Network](https://homelearnersnetwork.ca/)**
+An end-to-end content platform (Python, Azure, OpenAI API) with automated text generation, image synthesis, and a safety-moderation pipeline. I delivered ~80% of the MVP solo under strict student-data-privacy (PII) constraints, working directly with the client's security team; the platform anchored a $1M client engagement. I also built out their Shopify storefront theme.
+
+**Performance at scale**
+Tuned storefronts serving 75K–300K daily users — asset preloading and critical-render-path work that improved First Contentful Paint, shipped as fully WCAG-accessible UI.
+
+*Also: taught myself Unity/C# from scratch to ship an AR learning app to the Apple & Google stores — I pick up unfamiliar stacks fast when a project calls for it.*
+
+### Currently building
+
+- **Headless Shopify storefront** — Hydrogen v2, React 19, Storefront API (GraphQL), deployed on Oxygen. <!-- repo link coming -->
+- **TTcalculator (Mathhammer)** — a probability engine for tabletop gaming, with Vitest coverage on the tricky edge cases. <!-- repo link coming -->
+- Poking at **LLM safety** — built a small prompt-injection game to probe model vulnerabilities before wiring AI into client systems.
+
+> Repos are being cleaned up and made public — links landing here soon.
+
+### Tech I reach for
+
+**Frontend** &nbsp;
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Remix](https://img.shields.io/badge/Remix-000000?style=flat-square&logo=remix&logoColor=white)
+
+**Backend & data** &nbsp;
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+
+**Commerce & cloud** &nbsp;
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+
+### Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/casey-wood-5a2532176/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:caseywood252@gmail.com)
+
+Open to frontend / full-stack roles, and always happy to talk shop. When I'm away from the keyboard, I'm usually juggling — literally.
