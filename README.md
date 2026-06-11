@@ -1,27 +1,28 @@
 <h1 align="center">Hi, I'm Casey 👋</h1>
 
 <p align="center">
-  <b>Frontend-focused full-stack engineer specializing in Shopify commerce.</b><br>
-  React &amp; TypeScript up front, Node / Python / Azure behind it — with a niche in the revenue zone: Checkout, POS, and Customer Account extensions.
+  <b>Frontend-focused full-stack engineer — I ship commerce &amp; AI products end-to-end.</b><br>
+  React &amp; TypeScript up front, Node / Python / Azure behind it.<br>
+  Deep in the Shopify platform (public apps, themes, headless, extensions), with a soft spot for hard systems problems.
 </p>
 
 <p align="center">
-  📍 Regina, SK · 4+ years shipping production e-commerce &amp; AI products · open to frontend / full-stack roles
+  📍 Regina, SK · 4+ years shipping production e-commerce &amp; AI products · open to frontend, full-stack &amp; Shopify roles
 </p>
 
 ---
 
 ### What I do
 
-I build commerce and AI products end-to-end — from a blank repo to the App Store. My sharpest edge is Shopify's extension surface (Checkout, POS, Customer Accounts), where the code has to be fast, accessible, and correct because it sits directly on the path to a sale. I'm drawn to the ambiguous problems — vague requirements, missing docs, undocumented APIs — the kind where you have to dig in and figure it out.
+I take products from a blank repo to release and own the whole path. Most of my depth is in the Shopify ecosystem — I've shipped a public app, built themes, and worked across the checkout/POS/account surfaces — but the part I actually enjoy is the systems work underneath: integration architecture, data sync, performance, and making smart build-vs-buy calls. I'm drawn to ambiguous problems where the requirements are vague and the docs are missing, and you have to dig in and figure it out.
 
 ### Selected work
 
-**[PowerUP Retail](https://apps.shopify.com/powerup-retail) — Lead Engineer**
-My agency's first public Shopify app. I architected the full stack (React, Remix, TypeScript, PostgreSQL) and owned it from ideation through App Store release, including reverse-engineering undocumented corners of the App Bridge API to ship a stable MVP. I built the Checkout, POS, and Customer Account extensions that opened a new enterprise product line, and untangled "dependency hell" across 10+ simultaneous extension projects with a symlink-based shared-component architecture — a monorepo-style single source of truth that cut update-deployment time roughly in half.
+**[PowerUP Retail](https://apps.shopify.com/powerup-retail) — Lead Engineer · public Shopify app**
+My agency's first public app, owned end-to-end (React, Remix, TypeScript, PostgreSQL) from ideation through App Store review and release. The interesting engineering wasn't any single feature — it was keeping a *suite* maintainable: I solved dependency hell across 10+ simultaneous extension projects with a symlink-based shared-component architecture, a monorepo-style single source of truth that cut update-deployment time roughly in half. Along the way I reverse-engineered undocumented corners of the App Bridge API to ship a stable MVP, and built out the Checkout, POS, and Customer Account extensions that opened a new enterprise product line.
 
-**AI Content Platform — [Home Learners Network](https://homelearnersnetwork.ca/)**
-An end-to-end content platform (Python, Azure, OpenAI API) with automated text generation, image synthesis, and a safety-moderation pipeline. I delivered ~80% of the MVP solo under strict student-data-privacy (PII) constraints, working directly with the client's security team; the platform anchored a $1M client engagement. I also built out their Shopify storefront theme.
+**Home Learners Network — full-stack AI + integration platform**
+The project I'm most proud of, because it's a systems story end-to-end. I built their Shopify storefront [theme](https://homelearnersnetwork.ca/), then an AI content platform on top: a Python/Azure pipeline using the OpenAI API for automated text generation, image synthesis, and safety moderation — all under strict student-data-privacy (PII) constraints, working directly with the client's security team. The part I like most: rather than building a CMS, I used **Notion as the admin surface for educators** and wrote the sync engine tying Shopify user profiles ↔ Notion content ↔ Azure (Tables/Queues) into one consistent source of truth. I delivered ~80% of the MVP solo.
 
 **Performance at scale**
 Tuned storefronts serving 75K–300K daily users — asset preloading and critical-render-path work that improved First Contentful Paint, shipped as fully WCAG-accessible UI.
@@ -59,4 +60,4 @@ Tuned storefronts serving 75K–300K daily users — asset preloading and critic
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/casey-wood-5a2532176/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:caseywood252@gmail.com)
 
-Open to frontend / full-stack roles, and always happy to talk shop. When I'm away from the keyboard, I'm usually juggling — literally.
+Open to frontend, full-stack & Shopify roles, and always happy to talk shop. When I'm away from the keyboard, I'm usually juggling — literally.
